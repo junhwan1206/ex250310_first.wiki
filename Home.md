@@ -1,4 +1,5 @@
 Welcome to the ex250310_first wiki!
+
 [[c언어 주요 문법 정리함]]
 
 
